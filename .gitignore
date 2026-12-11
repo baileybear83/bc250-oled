@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.bak-*
+*.tmp
+.ruff_cache/
+config/
+.DS_Store
