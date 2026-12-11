@@ -1,0 +1,3 @@
+# OLED Control desktop app (installed into ~/.local/share/oled-control/venv)
+PySide6>=6.5
+pillow>=9.2

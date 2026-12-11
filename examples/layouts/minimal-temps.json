@@ -1,0 +1,60 @@
+{
+  "name": "Minimal temps",
+  "elements": [
+    {
+      "type": "pill",
+      "text": "CPU",
+      "x": 2,
+      "y": 0,
+      "filled": true
+    },
+    {
+      "type": "pill",
+      "text": "GPU",
+      "x": 69,
+      "y": 0,
+      "filled": true
+    },
+    {
+      "type": "value",
+      "field": "cpu_t",
+      "x": 2,
+      "y": 44,
+      "size": 30,
+      "align": "left",
+      "prefix": "",
+      "suffix": "\u00b0",
+      "decimals": 0
+    },
+    {
+      "type": "value",
+      "field": "gpu_t",
+      "x": 69,
+      "y": 44,
+      "size": 30,
+      "align": "left",
+      "prefix": "",
+      "suffix": "\u00b0",
+      "decimals": 0
+    },
+    {
+      "type": "line",
+      "x": 0,
+      "y": 50,
+      "x2": 127,
+      "y2": 50,
+      "dotted": true
+    },
+    {
+      "type": "value",
+      "field": "clock",
+      "x": 64,
+      "y": 63,
+      "size": 11,
+      "align": "center",
+      "prefix": "",
+      "suffix": "",
+      "decimals": 0
+    }
+  ]
+}

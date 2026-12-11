@@ -1,0 +1,7 @@
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+ignore = ["E731"]  # small lambdas are used on purpose for Qt signal wiring

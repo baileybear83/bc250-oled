@@ -1,0 +1,94 @@
+{
+  "name": "Starter HUD",
+  "elements": [
+    {
+      "type": "pill",
+      "text": "CPU",
+      "x": 2,
+      "y": 0,
+      "filled": true
+    },
+    {
+      "type": "pill",
+      "text": "GPU",
+      "x": 69,
+      "y": 0,
+      "filled": true
+    },
+    {
+      "type": "fan",
+      "x": 62,
+      "y": 5,
+      "r": 4
+    },
+    {
+      "type": "value",
+      "field": "cpu_t",
+      "x": 2,
+      "y": 33,
+      "size": 24,
+      "align": "left",
+      "prefix": "",
+      "suffix": "\u00b0",
+      "decimals": 0
+    },
+    {
+      "type": "value",
+      "field": "gpu_t",
+      "x": 69,
+      "y": 33,
+      "size": 24,
+      "align": "left",
+      "prefix": "",
+      "suffix": "\u00b0",
+      "decimals": 0
+    },
+    {
+      "type": "bar",
+      "field": "cpu_load",
+      "x": 3,
+      "y": 37,
+      "w": 56,
+      "h": 6,
+      "max": 100,
+      "style": "segments"
+    },
+    {
+      "type": "bar",
+      "field": "gpu_load",
+      "x": 70,
+      "y": 37,
+      "w": 56,
+      "h": 6,
+      "max": 100,
+      "style": "segments"
+    },
+    {
+      "type": "value",
+      "field": "cpu_load",
+      "x": 3,
+      "y": 59,
+      "size": 14,
+      "align": "left",
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0
+    },
+    {
+      "type": "value",
+      "field": "gpu_load",
+      "x": 125,
+      "y": 59,
+      "size": 14,
+      "align": "right",
+      "prefix": "",
+      "suffix": "%",
+      "decimals": 0
+    },
+    {
+      "type": "face",
+      "x": 64,
+      "y": 55
+    }
+  ]
+}

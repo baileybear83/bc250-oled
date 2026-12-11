@@ -1,0 +1,21 @@
+# Installed by install.sh. @OLED_HOME@, @OLED_BUS@ and @OLED_ADDR@ are filled in there.
+[Unit]
+Description=BC-250 OLED status display
+After=systemd-modules-load.service
+Wants=systemd-modules-load.service
+
+[Service]
+Type=simple
+WorkingDirectory=@OLED_HOME@
+Environment=OLED_BUS=@OLED_BUS@
+Environment=OLED_ADDR=@OLED_ADDR@
+Environment=PYTHONUNBUFFERED=1
+ExecStart=@OLED_HOME@/venv/bin/python @OLED_HOME@/oled_temps.py
+# /run/oled-temps holds live readings for the OLED Control app
+RuntimeDirectory=oled-temps
+RuntimeDirectoryMode=0755
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
